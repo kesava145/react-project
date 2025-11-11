@@ -1,0 +1,16 @@
+.greet{
+    font-size: 30px;
+    color: rgb(234, 22, 216);
+    background-color:rgb(234, 202, 22);
+    font-style: oblique;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: top;
+    justify-content: left;
+}
+.greeting{
+    display:flex ;
+    flex-direction:row ;
+
+}
